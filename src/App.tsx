@@ -23,8 +23,8 @@ const data = {
     { title:"Organic phosphorescence in Pt(II)-complexes linked to organic chromophores for blue-emitting organic light-emitting diodes", authors:"Seong Woon Jeong†, Hyung Joo Lee†, Bum June Park, Min-Jong Bong, Daehan Lee, Taekyung Kim*, Chul Hoon Kim*, Ho-Jin Son*", journal:"Communications Chemistry", publisher:"Nature Portfolio", year:"2025", vol:"8, 140", doi:"10.1038/s42004-025-01533-y", note:"", highlight:false },
   ],
   projects: [
-    { title:"Tether Length Modulation of Secondary Coordination Layer", period:"2024 – Present", status:"ongoing", desc:"Systematic variation of –OH/–OMe pendant length at 6,6′-bipy positions of Mn(I) complexes. Best performer Mn-DiMeOMe: TON 368, formate selectivity 97.8%.", tags:["Photocatalysis","CV","Operando FTIR","DFT","XRD"] },
-    { title:"Proton Relay Engineering in Mn(I) Complexes", period:"2022 – 2025", status:"published", desc:"Ethylene-bridged pendants mimic formate dehydrogenase. Mn-bpydiOMe: TON ~300, formate selectivity >94%. Published in Chem. Sci. 2026.", tags:["CO₂ Reduction","Operando FTIR","DFT","Mechanistic Study"] },
+    { title:"Tether Length Modulation of Secondary Coordination Layer", period:"2024 – Present", status:"ongoing", desc:"Systematic variation of –OH/–OMe pendant length at 6,6′-bipy positions of Mn(I) complexes. Best performer Mn-ᴰⁱᴹᵉᴼᴹᵉ: TON 368, formate selectivity 97.8%.", tags:["Photocatalysis","CV","Operando FTIR","DFT","XRD"] },
+    { title:"Proton Relay Engineering in Mn(I) Complexes", period:"2022 – 2025", status:"published", desc:"Ethylene-bridged pendants mimic formate dehydrogenase. Mn-bpyᵈⁱᴼᴹᵉ: TON ~300, formate selectivity >94%. Published in Chem. Sci. 2026.", tags:["CO₂ Reduction","Operando FTIR","DFT","Mechanistic Study"] },
   ],
   education: [
     { degree:"Ph.D. candidate, Inorganic Chemistry", institution:"Korea University", dept:"Department of Advanced Materials Chemistry", period:"Mar 2024 – Present", advisor:"Prof. Ho-Jin Son" },
@@ -51,7 +51,7 @@ const data = {
   ],
   gallery:[
     { title:"A secondary-sphere proton channel accelerating metal–hydride formation in Mn(I) catalysts for selective CO₂-to-formate conversion", tag:"Chem. Sci. 2026", desc:"TOC graphic for proton relay engineering in Mn(I) catalysts", hue:"210", img:"/CV/TOC_graphic.png", pinned:true },
-    { title:"Synthetic route to mono-bipyridyl Mn(I) complexes", tag:"Scheme", desc:"Scheme. Synthetic route to mono-bipyridyl Mn(I) complexes under the given conditions: (i) MeLi, diethyl ether, 0 ℃, 8 h; (ii) LDA, paraformaldehyde, THF, −78 °C, 10 h; (iii) KOH, iodomethane, ACN, 5 h; (iv) KOH, iodoethane, ACN, 5 h; (v) n-BuLi, THF, 0 ℃, 10 h; (vi) [Mn(CO)5Br], diethyl ether, 40 °C, 10 h.", hue:"260", img:"/CV/Mn_bpy_synthesis_scheme.png", pinned:false },
+    { title:"Synthetic route to mono-bipyridyl Mn(I) complexes", tag:"Scheme", desc:"Scheme. Synthetic route to mono-bipyridyl Mn(I) complexes under the given conditions: (i) MeLi, diethyl ether, 0 ℃, 8 h; (ii) LDA, paraformaldehyde, THF, −78 °C, 10 h; (iii) KOH, iodomethane, ACN, 5 h; (iv) KOH, iodoethane, ACN, 5 h; (v) 𝑛-BuLi, THF, 0 ℃, 10 h; (vi) [Mn(CO)₅Br], diethyl ether, 40 °C, 10 h.", hue:"260", img:"/CV/Mn_bpy_synthesis_scheme.png", pinned:false },
   ],
 };
 
