@@ -8,7 +8,7 @@ const data = {
   name: "Min-Jong Bong",
   title: "Ph.D. Candidate in Inorganic Chemistry",
   affiliation: "Korea University · Advisor: Prof. Ho-Jin Son",
-  updated: "2026-10-10 16:05 KST",
+  updated: "2026-12-04 10:36 KST",
   email: "bong1464@korea.ac.kr",
   github: "github.com/M-JBong",
   scholar: "https://scholar.google.com/citations?hl=ko&user=5ujZumkAAAAJ",
@@ -51,6 +51,7 @@ const data = {
   ],
   gallery:[
     { title:"A secondary-sphere proton channel accelerating metal–hydride formation in Mn(I) catalysts for selective CO₂-to-formate conversion", tag:"Chem. Sci. 2026", desc:"TOC graphic for proton relay engineering in Mn(I) catalysts", hue:"210", img:"/CV/TOC_graphic.png", pinned:true },
+    { title:"Synthetic route to mono-bipyridyl Mn(I) complexes", tag:"Scheme", desc:"Scheme. Synthetic route to mono-bipyridyl Mn(I) complexes under the given conditions: (i) MeLi, diethyl ether, 0 ℃, 8 h; (ii) LDA, paraformaldehyde, THF, −78 °C, 10 h; (iii) KOH, iodomethane, ACN, 5 h; (iv) KOH, iodoethane, ACN, 5 h; (v) n-BuLi, THF, 0 ℃, 10 h; (vi) [Mn(CO)5Br], diethyl ether, 40 °C, 10 h.", hue:"260", img:"/CV/Mn_bpy_synthesis_scheme.png", pinned:false },
   ],
 };
 
