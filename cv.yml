@@ -81,12 +81,12 @@ projects:
   - title: Tether Length Modulation of Secondary Coordination Layer
     period: "2024 – Present"
     status: ongoing
-    desc: "Systematic variation of –OH/–OMe pendant length at 6,6′-bipy positions of Mn(I) complexes. Best performer Mn-DiMeOMe: TON 368, formate selectivity 97.8%."
+    desc: "Systematic variation of –OH/–OMe pendant length at 6,6′-bipy positions of Mn(I) complexes. Best performer Mn-ᴰⁱᴹᵉᴼᴹᵉ: TON 368, formate selectivity 97.8%."
     tags: [Photocatalysis, CV, Operando FTIR, DFT, XRD]
   - title: Proton Relay Engineering in Mn(I) Complexes
     period: "2022 – 2025"
     status: published
-    desc: "Ethylene-bridged pendants mimic formate dehydrogenase. Mn-bpydiOMe: TON ~300, formate selectivity >94%. Published in Chem. Sci. 2026."
+    desc: "Ethylene-bridged pendants mimic formate dehydrogenase. Mn-bpyᵈⁱᴼᴹᵉ: TON ~300, formate selectivity >94%. Published in Chem. Sci. 2026."
     tags: [CO₂ Reduction, Operando FTIR, DFT, Mechanistic Study]
 
 skills:
