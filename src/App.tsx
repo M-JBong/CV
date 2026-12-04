@@ -8,7 +8,7 @@ const data = {
   name: "Min-Jong Bong",
   title: "Ph.D. Candidate in Inorganic Chemistry",
   affiliation: "Korea University · Advisor: Prof. Ho-Jin Son",
-  updated: "2026-12-04 10:36 KST",
+  updated: "2026-12-04 10:50 KST",
   email: "bong1464@korea.ac.kr",
   github: "github.com/M-JBong",
   scholar: "https://scholar.google.com/citations?hl=ko&user=5ujZumkAAAAJ",
@@ -51,7 +51,8 @@ const data = {
   ],
   gallery:[
     { title:"A secondary-sphere proton channel accelerating metal–hydride formation in Mn(I) catalysts for selective CO₂-to-formate conversion", tag:"Chem. Sci. 2026", desc:"TOC graphic for proton relay engineering in Mn(I) catalysts", hue:"210", img:"/CV/TOC_graphic.png", pinned:true },
-    { title:"Synthetic route to mono-bipyridyl Mn(I) complexes", tag:"Scheme", desc:"Scheme. Synthetic route to mono-bipyridyl Mn(I) complexes under the given conditions: (i) MeLi, diethyl ether, 0 ℃, 8 h; (ii) LDA, paraformaldehyde, THF, −78 °C, 10 h; (iii) KOH, iodomethane, ACN, 5 h; (iv) KOH, iodoethane, ACN, 5 h; (v) 𝑛-BuLi, THF, 0 ℃, 10 h; (vi) [Mn(CO)₅Br], diethyl ether, 40 °C, 10 h.", hue:"260", img:"/CV/Mn_bpy_synthesis_scheme.png", pinned:false },
+    { title:"Synthetic route to mono-bipyridyl Mn(I) complexes", tag:"Scheme", desc:"Scheme. Synthetic route to mono-bipyridyl Mn(I) complexes under the given conditions: (𝑖) MeLi, diethyl ether, 0 ℃, 8 h; (𝑖𝑖) LDA, paraformaldehyde, THF, −78 °C, 10 h; (𝑖𝑖𝑖) KOH, iodomethane, ACN, 5 h; (𝑖𝑣) KOH, iodoethane, ACN, 5 h; (𝑣) 𝑛-BuLi, THF, 0 ℃, 10 h; (𝑣𝑖) [Mn(CO)₅Br], diethyl ether, 40 °C, 10 h.", hue:"260", img:"/CV/Mn_bpy_synthesis_scheme.png", pinned:false },
+    { title:"Synthetic route to tether-length Mn(I) complexes", tag:"Scheme", desc:"Scheme. Synthetic route to mono-bipyridyl Mn(I) complexes under the given conditions: (𝑖) Pd(PPh₃)₄, Toluene, 120 °C, 18 h; (𝑖𝑖) MeLi, diethyl ether, 0 ℃, 8 h; (𝑖𝑖𝑖) NBS, AIBN, Chloroform, 60 °C, 10 h; (𝑖𝑣) KOH, MeOH, 70 ℃, 10 h; (𝑣) LDA, paraformaldehyde, THF, −78 °C, 10 h; (𝑣𝑖) KOH, iodomethane, ACN, RT, 5 h; (𝑣𝑖𝑖) LDA, 2-(2-Bromoethoxy)tetrahydro-2𝐻-pyran, THF, −78 °C, 5 h; (𝑣𝑖𝑖𝑖) HCl, ACN, RT, 12 h; (𝑖𝑥) KOH, iodomethane, ACN, RT, 5 h; (𝑥) [Mn(CO)₅Br], diethyl ether, 40 °C, 10 h.", hue:"280", img:"/CV/Mn_bpy_tether_scheme.png", pinned:false },
   ],
 };
 
